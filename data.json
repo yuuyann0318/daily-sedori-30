@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T06:30:23.295894+09:00",
- "date_jst": "2026-12-21",
+ "generated_at": "2026-12-22T06:30:20.773417+09:00",
+ "date_jst": "2026-12-22",
  "count": 30,
  "grade_counts": {
-  "S": 30,
-  "A": 0,
+  "S": 21,
+  "A": 9,
   "B": 0
  },
  "notes": [
@@ -29,22 +29,22 @@
    "reasons": [
     "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み7,271円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "いまの値段は90日の平均（5,802円）より67%高めです",
-    "カテゴリーのランキングは870位です"
+    "いまの値段は90日の平均（5,906円）より64%高めです",
+    "カテゴリーのランキングは981位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約5,802円）より67%高めです。平均に戻ると利益が減ります。",
+    "いまの価格は90日平均（約5,906円）より64%高めです。平均に戻ると利益が減ります。",
     "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
    ],
    "metrics": {
     "price_yen": 9699,
     "price_is_cart": true,
-    "sales_rank": 870,
+    "sales_rank": 981,
     "est_monthly_sold": 1000,
     "seller_count_now": 4,
     "seller_count_90d_ago": null,
-    "price_vs_avg90_pct": 67.2,
-    "data_updated_at": "2026-12-20T21:30:21.337593+00:00",
+    "price_vs_avg90_pct": 64.2,
+    "data_updated_at": "2026-12-21T21:30:19.250795+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -100,8 +100,8 @@
    },
    "variations": [],
    "listing": {
-    "is_new_today": true,
-    "streak_days": 1
+    "is_new_today": false,
+    "streak_days": 2
    }
   },
   {
@@ -116,22 +116,22 @@
    "reasons": [
     "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み5,637円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "いまの値段は90日の平均（1,962円）より303%高めです",
-    "カテゴリーのランキングは88位です"
+    "いまの値段は90日の平均（2,202円）より259%高めです",
+    "カテゴリーのランキングは153位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約1,962円）より303%高めです。平均に戻ると利益が減ります。",
+    "いまの価格は90日平均（約2,202円）より259%高めです。平均に戻ると利益が減ります。",
     "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
    ],
    "metrics": {
     "price_yen": 7899,
     "price_is_cart": true,
-    "sales_rank": 88,
+    "sales_rank": 153,
     "est_monthly_sold": 1000,
     "seller_count_now": 5,
     "seller_count_90d_ago": null,
-    "price_vs_avg90_pct": 302.6,
-    "data_updated_at": "2026-12-20T21:30:22.267642+00:00",
+    "price_vs_avg90_pct": 258.7,
+    "data_updated_at": "2026-12-21T21:30:19.255170+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -187,126 +187,38 @@
    },
    "variations": [],
    "listing": {
-    "is_new_today": true,
-    "streak_days": 1
+    "is_new_today": false,
+    "streak_days": 2
    }
   },
   {
    "rank": 3,
-   "asin": "B0FYNGQP53",
-   "title": "バッファロー Wi-Fi 7(11be)対応デュアルバンドWi-Fiルーター WSR3600BE4P-BK",
-   "category": "パソコン・周辺機器",
-   "image_url": "https://m.media-amazon.com/images/I/21FfylM9VAL.jpg",
-   "grade": "S",
-   "score": 99.7,
-   "headline": "1か月におよそ2,000個売れているペースです（推定）。送料込み11,591円までなら仕入れてOKです。",
-   "reasons": [
-    "1か月におよそ2,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み11,591円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の68人から50人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（13,865円）より14%高めです",
-    "この90日で出品者の数が917回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは819位です"
-   ],
-   "cautions": [
-    "いまの価格は90日平均（約13,865円）より14%高めです。平均に戻ると利益が減ります。"
-   ],
-   "metrics": {
-    "price_yen": 15800,
-    "price_is_cart": true,
-    "sales_rank": 819,
-    "est_monthly_sold": 2000,
-    "seller_count_now": 50,
-    "seller_count_90d_ago": 68,
-    "price_vs_avg90_pct": 14.0,
-    "data_updated_at": "2026-12-20T21:30:21.343026+00:00",
-    "data_stale": false
-   },
-   "ceiling": {
-    "ceiling_yen": 11591,
-    "conditional": false,
-    "breakdown": {
-     "sale_price_yen": 15800,
-     "referral_fee_yen": 2677,
-     "fba_fee_yen": 532,
-     "misc_cost_yen": 0,
-     "target_profit_yen": 1000,
-     "size_label": "標準"
-    },
-    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
-   },
-   "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0FYNGQP53",
-    "keepa_url": "https://keepa.com/#!product/5-B0FYNGQP53",
-    "sourcing": [
-     {
-      "label": "価格.com",
-      "url": "https://search.kakaku.com/4981254072752/"
-     },
-     {
-      "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK"
-     },
-     {
-      "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK"
-     },
-     {
-      "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK"
-     },
-     {
-      "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/4981254072752/"
-     },
-     {
-      "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=4981254072752"
-     },
-     {
-      "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=4981254072752"
-     },
-     {
-      "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
-     }
-    ]
-   },
-   "variations": [],
-   "listing": {
-    "is_new_today": false,
-    "streak_days": 1
-   }
-  },
-  {
-   "rank": 4,
    "asin": "B0HK7XBTVX",
    "title": "スマートウォッチ【2026 新バージョン】iPhone対応 アンドロイド対応 メンズ レディース Bluetooth通話機能 メッセージ通知 1.83インチ大画面 多種類文字盤 腕時計 多種類運動モード 活動量計 スポーツウォッチ 薄型軽量 天気予報 音楽再生 Smart Watch (L1-20MM-CC2)",
    "category": "家電＆カメラ",
    "image_url": "https://m.media-amazon.com/images/I/51UiHNfbqVL.jpg",
    "grade": "S",
-   "score": 99.3,
+   "score": 99.0,
    "headline": "1か月におよそ4,000個売れているペースです（推定）。送料込み20,069円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ4,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み20,069円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "いまの値段は90日の平均（20,851円）より14%高めです",
-    "カテゴリーのランキングは162位です"
+    "いまの値段は90日の平均（20,929円）より14%高めです",
+    "カテゴリーのランキングは193位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約20,851円）より14%高めです。平均に戻ると利益が減ります。",
+    "いまの価格は90日平均（約20,929円）より14%高めです。平均に戻ると利益が減ります。",
     "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
    ],
    "metrics": {
     "price_yen": 23800,
     "price_is_cart": true,
-    "sales_rank": 162,
+    "sales_rank": 193,
     "est_monthly_sold": 4000,
     "seller_count_now": 3,
     "seller_count_90d_ago": null,
-    "price_vs_avg90_pct": 14.1,
-    "data_updated_at": "2026-12-20T21:30:22.269272+00:00",
+    "price_vs_avg90_pct": 13.7,
+    "data_updated_at": "2026-12-21T21:30:19.284485+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -358,12 +270,12 @@
    },
    "variations": [],
    "listing": {
-    "is_new_today": true,
-    "streak_days": 1
+    "is_new_today": false,
+    "streak_days": 2
    }
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0H6R86V4M",
    "title": "モバイルバッテリー MagSafe対応 16000ｍAh大容量 PD22.5W急速充電 3台同時充電可能 マグネット式 マグセーフ スマホ充電器 LCD電量残量表示 USB-A出力ポート/Type-C出入力ポート ワイヤレス充電器 スタンド付き 軽量 PSE認証済み iPhone 18/17/16/15/14/13シリーズ 機内持ち込み可 旅行/出張/アウトドア/キャンプ/停電対策/防災",
    "category": "家電＆カメラ",
@@ -387,7 +299,7 @@
     "seller_count_now": 0,
     "seller_count_90d_ago": null,
     "price_vs_avg90_pct": null,
-    "data_updated_at": "2026-12-20T21:30:21.369710+00:00",
+    "data_updated_at": "2026-12-21T21:30:19.285737+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -444,131 +356,44 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 6,
-   "asin": "B0H9Y1LX4N",
-   "title": "イヤホン bluetooth ワイヤレスイヤホン mini型睡眠用 ブルートゥースイヤホン ぶるーとぅーす イヤフォン 数字LEDディスプレイ ENC 通話ノイズリダクション IPX4 防水 長時間再生 Type-C 充電 スポーツ通勤音楽用 スマホ対応 (ブラック4.05)",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/41OCkdosMDL.jpg",
+   "rank": 5,
+   "asin": "B0FYNGQP53",
+   "title": "バッファロー Wi-Fi 7(11be)対応デュアルバンドWi-Fiルーター WSR3600BE4P-BK",
+   "category": "パソコン・周辺機器",
+   "image_url": "https://m.media-amazon.com/images/I/21FfylM9VAL.jpg",
    "grade": "S",
-   "score": 97.1,
-   "headline": "1か月におよそ700個売れているペースです（推定）。送料込み18,637円までなら仕入れてOKです。",
+   "score": 97.2,
+   "headline": "1か月におよそ2,000個売れているペースです（推定）。送料込み10,761円までなら仕入れてOKです。",
    "reasons": [
-    "1か月におよそ700個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み18,637円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "いまの値段は90日の平均（19,298円）より15%高めです",
-    "カテゴリーのランキングは1,709位です"
-   ],
-   "cautions": [
-    "いまの価格は90日平均（約19,298円）より15%高めです。平均に戻ると利益が減ります。",
-    "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
-   ],
-   "metrics": {
-    "price_yen": 22222,
-    "price_is_cart": true,
-    "sales_rank": 1709,
-    "est_monthly_sold": 700,
-    "seller_count_now": 4,
-    "seller_count_90d_ago": null,
-    "price_vs_avg90_pct": 15.2,
-    "data_updated_at": "2026-12-20T21:30:22.341870+00:00",
-    "data_stale": false
-   },
-   "ceiling": {
-    "ceiling_yen": 18637,
-    "conditional": false,
-    "breakdown": {
-     "sale_price_yen": 22222,
-     "referral_fee_yen": 2053,
-     "fba_fee_yen": 532,
-     "misc_cost_yen": 0,
-     "target_profit_yen": 1000,
-     "size_label": "標準"
-    },
-    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
-   },
-   "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0H9Y1LX4N",
-    "keepa_url": "https://keepa.com/#!product/5-B0H9Y1LX4N",
-    "sourcing": [
-     {
-      "label": "価格.com",
-      "url": "https://search.kakaku.com/0768572816770/"
-     },
-     {
-      "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20BUSAX%20D19"
-     },
-     {
-      "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20BUSAX%20D19"
-     },
-     {
-      "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20BUSAX%20D19"
-     },
-     {
-      "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/0768572816770/"
-     },
-     {
-      "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=0768572816770"
-     },
-     {
-      "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=0768572816770"
-     },
-     {
-      "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=BUSAX%20D19%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
-     }
-    ]
-   },
-   "variations": [],
-   "listing": {
-    "is_new_today": true,
-    "streak_days": 1
-   }
-  },
-  {
-   "rank": 7,
-   "asin": "B0DY89Z83G",
-   "title": "KODAK Pixpro C1–超コンパクトデジタルカメラ|13MP BSI CMOS、4倍ズーム、2.8インチLCDスクリーン、LEDフラッシュ–茶色",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/4160VCOPXAL.jpg",
-   "grade": "S",
-   "score": 96.3,
-   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み13,398円までなら仕入れてOKです。",
-   "reasons": [
-    "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み13,398円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の26人から14人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（15,830円）より4%高めです",
-    "この90日で出品者の数が320回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは195位です"
+    "1か月におよそ2,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み10,761円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の75人から58人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（13,892円）より7%高めです",
+    "この90日で出品者の数が918回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは878位です"
    ],
    "cautions": [],
    "metrics": {
-    "price_yen": 16450,
+    "price_yen": 14800,
     "price_is_cart": true,
-    "sales_rank": 195,
-    "est_monthly_sold": 1000,
-    "seller_count_now": 14,
-    "seller_count_90d_ago": 26,
-    "price_vs_avg90_pct": 3.9,
-    "data_updated_at": "2026-12-20T21:30:21.371583+00:00",
+    "sales_rank": 878,
+    "est_monthly_sold": 2000,
+    "seller_count_now": 58,
+    "seller_count_90d_ago": 75,
+    "price_vs_avg90_pct": 6.5,
+    "data_updated_at": "2026-12-21T21:30:19.257171+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 13398,
+    "ceiling_yen": 10761,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 16450,
-     "referral_fee_yen": 1520,
+     "sale_price_yen": 14800,
+     "referral_fee_yen": 2507,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -577,85 +402,85 @@
     "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
    },
    "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0DY89Z83G",
-    "keepa_url": "https://keepa.com/#!product/5-B0DY89Z83G",
+    "amazon_url": "https://www.amazon.co.jp/dp/B0FYNGQP53",
+    "keepa_url": "https://keepa.com/#!product/5-B0FYNGQP53",
     "sourcing": [
      {
       "label": "価格.com",
-      "url": "https://search.kakaku.com/0819900014389/"
+      "url": "https://search.kakaku.com/4981254072752/"
      },
      {
       "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20KODAK%20C1BN"
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK"
      },
      {
       "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20KODAK%20C1BN"
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK"
      },
      {
       "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20KODAK%20C1BN"
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK"
      },
      {
       "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/0819900014389/"
+      "url": "https://search.rakuten.co.jp/search/mall/4981254072752/"
      },
      {
       "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=0819900014389"
+      "url": "https://shopping.yahoo.co.jp/search?p=4981254072752"
      },
      {
       "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=0819900014389"
+      "url": "https://www.google.com/search?q=4981254072752"
      },
      {
       "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=KODAK%20C1BN%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+      "url": "https://www.google.com/search?q=%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20WSR3600BE4P-BK%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
      }
     ]
    },
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 8,
+   "rank": 6,
    "asin": "B0HKJCBLR9",
    "title": "【2026革新】KIMOKU ワイヤレスイヤホン Bluetooth6.0 空気伝導 ブルートゥース イヤホン 睡眠用 寝返り痛くない 超軽量化 Hi-Fi音質 タッチコントロール長時間再生 自動ペアリング Type-C充電 IPX7防水 音量調整 片耳/両耳 持ち運び便利 iOS/Android/PC対応 運動/ゲーム/テレワーク/通学/通勤/WEB会議 (ブラック)",
    "category": "家電＆カメラ",
    "image_url": "https://m.media-amazon.com/images/I/4164c0WQPPL.jpg",
    "grade": "S",
    "score": 95.9,
-   "headline": "1か月におよそ600個売れているペースです（推定）。送料込み3,005円までなら仕入れてOKです。",
+   "headline": "1か月におよそ600個売れているペースです（推定）。送料込み3,913円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ600個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み3,005円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "いまの値段は90日の平均（4,295円）より16%高めです",
-    "カテゴリーのランキングは3,749位です"
+    "送料込み3,913円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "いまの値段は90日の平均（4,312円）より39%高めです",
+    "カテゴリーのランキングは6,295位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約4,295円）より16%高めです。平均に戻ると利益が減ります。",
+    "いまの価格は90日平均（約4,312円）より39%高めです。平均に戻ると利益が減ります。",
     "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
    ],
    "metrics": {
-    "price_yen": 4999,
+    "price_yen": 5999,
     "price_is_cart": true,
-    "sales_rank": 3749,
+    "sales_rank": 6295,
     "est_monthly_sold": 600,
-    "seller_count_now": 3,
+    "seller_count_now": 2,
     "seller_count_90d_ago": null,
-    "price_vs_avg90_pct": 16.4,
-    "data_updated_at": "2026-12-20T21:30:21.370764+00:00",
+    "price_vs_avg90_pct": 39.1,
+    "data_updated_at": "2026-12-21T21:30:19.300587+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 3005,
+    "ceiling_yen": 3913,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 4999,
-     "referral_fee_yen": 462,
+     "sale_price_yen": 5999,
+     "referral_fee_yen": 554,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -699,47 +524,47 @@
    },
    "variations": [],
    "listing": {
-    "is_new_today": true,
-    "streak_days": 1
+    "is_new_today": false,
+    "streak_days": 2
    }
   },
   {
-   "rank": 9,
+   "rank": 7,
    "asin": "B092VCK3J8",
    "title": "バッファロー USB3.2(Gen.1)対応外付けHDD メカニカルハードデイスク 4TB ブラック HD-LE4U3-BB",
    "category": "パソコン・周辺機器",
    "image_url": "https://m.media-amazon.com/images/I/41inNnbxVkL.jpg",
    "grade": "S",
    "score": 95.2,
-   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み26,350円までなら仕入れてOKです。",
+   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み26,334円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ500個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み26,350円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の38人から35人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（26,725円）より26%高めです",
-    "この90日で出品者の数が664回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは867位です"
+    "送料込み26,334円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の41人から33人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（26,829円）より25%高めです",
+    "この90日で出品者の数が665回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは766位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約26,725円）より26%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約26,829円）より25%高めです。平均に戻ると利益が減ります。"
    ],
    "metrics": {
-    "price_yen": 33569,
+    "price_yen": 33549,
     "price_is_cart": true,
-    "sales_rank": 867,
+    "sales_rank": 766,
     "est_monthly_sold": 500,
-    "seller_count_now": 35,
-    "seller_count_90d_ago": 38,
-    "price_vs_avg90_pct": 25.6,
-    "data_updated_at": "2026-12-20T21:30:21.450628+00:00",
+    "seller_count_now": 33,
+    "seller_count_90d_ago": 41,
+    "price_vs_avg90_pct": 25.0,
+    "data_updated_at": "2026-12-21T21:30:19.301214+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 26350,
+    "ceiling_yen": 26334,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 33569,
-     "referral_fee_yen": 5687,
+     "sale_price_yen": 33549,
+     "referral_fee_yen": 5683,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -797,54 +622,50 @@
     {
      "asin": "B092V9Z1MS",
      "title": "バッファロー外付けHDD 2TB ホワイト USB3.2(Gen.1)対応 HD-LE2U3-WB"
-    },
-    {
-     "asin": "B092V9J2YV",
-     "title": "バッファロー 外付けHDD 4TB ホワイト USB3.2(Gen.1)対応 HD-LE4U3-WB"
     }
    ],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 10,
+   "rank": 8,
    "asin": "B0B3XCH7DD",
    "title": "バッファロー HD-EDS2U3-BE パソコン&テレビ録画用 外付けHDD 2TB",
    "category": "パソコン・周辺機器",
    "image_url": "https://m.media-amazon.com/images/I/41usnlXtMQL.jpg",
    "grade": "S",
    "score": 95.2,
-   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み17,142円までなら仕入れてOKです。",
+   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み18,983円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ500個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み17,142円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の54人から7人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（18,904円）より19%高めです",
-    "この90日で出品者の数が322回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは987位です"
+    "送料込み18,983円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の52人から11人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（18,977円）より30%高めです",
+    "この90日で出品者の数が329回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは1,383位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約18,904円）より19%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約18,977円）より30%高めです。平均に戻ると利益が減ります。"
    ],
    "metrics": {
-    "price_yen": 22483,
+    "price_yen": 24699,
     "price_is_cart": true,
-    "sales_rank": 987,
+    "sales_rank": 1383,
     "est_monthly_sold": 500,
-    "seller_count_now": 7,
-    "seller_count_90d_ago": 54,
-    "price_vs_avg90_pct": 18.9,
-    "data_updated_at": "2026-12-20T21:30:21.382898+00:00",
+    "seller_count_now": 11,
+    "seller_count_90d_ago": 52,
+    "price_vs_avg90_pct": 29.6,
+    "data_updated_at": "2026-12-21T21:30:19.408847+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 17142,
+    "ceiling_yen": 18983,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 22483,
-     "referral_fee_yen": 3809,
+     "sale_price_yen": 24699,
+     "referral_fee_yen": 4184,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -893,11 +714,96 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 11,
+   "rank": 9,
+   "asin": "B0H9Y1LX4N",
+   "title": "イヤホン bluetooth ワイヤレスイヤホン mini型睡眠用 ブルートゥースイヤホン ぶるーとぅーす イヤフォン 数字LEDディスプレイ ENC 通話ノイズリダクション IPX4 防水 長時間再生 Type-C 充電 スポーツ通勤音楽用 スマホ対応 (ブラック4.05)",
+   "category": "家電＆カメラ",
+   "image_url": "https://m.media-amazon.com/images/I/41OCkdosMDL.jpg",
+   "grade": "S",
+   "score": 92.7,
+   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み18,637円までなら仕入れてOKです。",
+   "reasons": [
+    "1か月におよそ500個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み18,637円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "カテゴリーのランキングは2,887位です"
+   ],
+   "cautions": [
+    "データが足りない項目があります: 値段と出品者の動き・売れている証拠。その分は判定から外して計算しています。"
+   ],
+   "metrics": {
+    "price_yen": 22222,
+    "price_is_cart": true,
+    "sales_rank": 2887,
+    "est_monthly_sold": 500,
+    "seller_count_now": 0,
+    "seller_count_90d_ago": null,
+    "price_vs_avg90_pct": null,
+    "data_updated_at": "2026-12-21T21:30:19.286451+00:00",
+    "data_stale": false
+   },
+   "ceiling": {
+    "ceiling_yen": 18637,
+    "conditional": false,
+    "breakdown": {
+     "sale_price_yen": 22222,
+     "referral_fee_yen": 2053,
+     "fba_fee_yen": 532,
+     "misc_cost_yen": 0,
+     "target_profit_yen": 1000,
+     "size_label": "標準"
+    },
+    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
+   },
+   "links": {
+    "amazon_url": "https://www.amazon.co.jp/dp/B0H9Y1LX4N",
+    "keepa_url": "https://keepa.com/#!product/5-B0H9Y1LX4N",
+    "sourcing": [
+     {
+      "label": "価格.com",
+      "url": "https://search.kakaku.com/0768572816770/"
+     },
+     {
+      "label": "ヨドバシ.com(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20BUSAX%20D19"
+     },
+     {
+      "label": "ビックカメラ(型番)",
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20BUSAX%20D19"
+     },
+     {
+      "label": "ヤマダウェブコム(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20BUSAX%20D19"
+     },
+     {
+      "label": "楽天市場",
+      "url": "https://search.rakuten.co.jp/search/mall/0768572816770/"
+     },
+     {
+      "label": "Yahoo!ショッピング",
+      "url": "https://shopping.yahoo.co.jp/search?p=0768572816770"
+     },
+     {
+      "label": "Google（JANで横断）",
+      "url": "https://www.google.com/search?q=0768572816770"
+     },
+     {
+      "label": "メーカー公式を探す",
+      "url": "https://www.google.com/search?q=BUSAX%20D19%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+     }
+    ]
+   },
+   "variations": [],
+   "listing": {
+    "is_new_today": false,
+    "streak_days": 2
+   }
+  },
+  {
+   "rank": 10,
    "asin": "B07JCK6XZX",
    "title": "バッファロー HD-NRLD2.0U3-BA 2TB 外付けハードディスクドライブ スタンダードモデル ブラック",
    "category": "パソコン・周辺機器",
@@ -908,23 +814,23 @@
    "reasons": [
     "1か月におよそ500個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み17,979円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の23人から29人に増えています（ライバルが増えています）",
-    "いまの値段は90日の平均（19,854円）より18%高めです",
-    "この90日で出品者の数が487回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは1,218位です"
+    "出品者は90日前の23人から28人に増えています（ライバルが増えています）",
+    "いまの値段は90日の平均（19,918円）より18%高めです",
+    "この90日で出品者の数が484回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは1,167位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約19,854円）より18%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約19,918円）より18%高めです。平均に戻ると利益が減ります。"
    ],
    "metrics": {
     "price_yen": 23490,
     "price_is_cart": true,
-    "sales_rank": 1218,
+    "sales_rank": 1167,
     "est_monthly_sold": 500,
-    "seller_count_now": 29,
+    "seller_count_now": 28,
     "seller_count_90d_ago": 23,
-    "price_vs_avg90_pct": 18.3,
-    "data_updated_at": "2026-12-20T21:30:21.631304+00:00",
+    "price_vs_avg90_pct": 17.9,
+    "data_updated_at": "2026-12-21T21:30:19.451660+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -981,46 +887,46 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 12,
+   "rank": 11,
    "asin": "B09FJTYT4N",
    "title": "バッファロー HD-EDS4U3-BE パソコン&テレビ録画用 外付けHDD 4TB",
    "category": "パソコン・周辺機器",
    "image_url": "https://m.media-amazon.com/images/I/31K-NR6wlQL.jpg",
    "grade": "S",
    "score": 91.7,
-   "headline": "1か月におよそ300個売れているペースです（推定）。送料込み24,217円までなら仕入れてOKです。",
+   "headline": "1か月におよそ300個売れているペースです（推定）。送料込み24,856円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ300個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み24,217円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の56人から41人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（26,241円）より18%高めです",
-    "この90日で出品者の数が450回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは1,986位です"
+    "送料込み24,856円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の55人から41人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（26,351円）より20%高めです",
+    "この90日で出品者の数が460回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは1,570位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約26,241円）より18%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約26,351円）より20%高めです。平均に戻ると利益が減ります。"
    ],
    "metrics": {
-    "price_yen": 31000,
+    "price_yen": 31770,
     "price_is_cart": true,
-    "sales_rank": 1986,
+    "sales_rank": 1570,
     "est_monthly_sold": 300,
     "seller_count_now": 41,
-    "seller_count_90d_ago": 56,
-    "price_vs_avg90_pct": 18.1,
-    "data_updated_at": "2026-12-20T21:30:22.510055+00:00",
+    "seller_count_90d_ago": 55,
+    "price_vs_avg90_pct": 19.5,
+    "data_updated_at": "2026-12-21T21:30:19.482987+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 24217,
+    "ceiling_yen": 24856,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 31000,
-     "referral_fee_yen": 5251,
+     "sale_price_yen": 31770,
+     "referral_fee_yen": 5382,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -1069,38 +975,38 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 13,
+   "rank": 12,
    "asin": "B0D53VJJ7F",
    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック)",
    "category": "家電＆カメラ",
    "image_url": "https://m.media-amazon.com/images/I/4112nHQ3AaL.jpg",
    "grade": "S",
-   "score": 91.0,
+   "score": 91.2,
    "headline": "1か月におよそ3,000個売れているペースです（推定）。送料込み4,448円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ3,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み4,448円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の4人から10人に増えています（ライバルが増えています）",
-    "いまの値段は90日の平均（5,449円）より21%高めです",
-    "この90日で出品者の数が58回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは565位です"
+    "出品者は90日前の5人から9人に増えています（ライバルが増えています）",
+    "いまの値段は90日の平均（5,474円）より20%高めです",
+    "この90日で出品者の数が60回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは686位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約5,449円）より21%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約5,474円）より20%高めです。平均に戻ると利益が減ります。"
    ],
    "metrics": {
     "price_yen": 6589,
     "price_is_cart": true,
-    "sales_rank": 565,
+    "sales_rank": 686,
     "est_monthly_sold": 3000,
-    "seller_count_now": 10,
-    "seller_count_90d_ago": 4,
-    "price_vs_avg90_pct": 20.9,
-    "data_updated_at": "2026-12-20T21:30:21.677458+00:00",
+    "seller_count_now": 9,
+    "seller_count_90d_ago": 5,
+    "price_vs_avg90_pct": 20.4,
+    "data_updated_at": "2026-12-21T21:30:19.586045+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -1157,132 +1063,44 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 14,
-   "asin": "B0BSN6NQQ7",
-   "title": "アガツマ(AGATSUMA)　アンパンマン　どこでもシャワー【2023】",
-   "category": "おもちゃ",
-   "image_url": "https://m.media-amazon.com/images/I/41mYMxZatZL.jpg",
-   "grade": "S",
-   "score": 90.2,
-   "headline": "1か月におよそ300個売れているペースです（推定）。送料込み2,896円までなら仕入れてOKです。",
-   "reasons": [
-    "1か月におよそ300個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み2,896円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の16人から10人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（4,369円）より14%高めです",
-    "この90日で出品者の数が564回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは2,024位です"
-   ],
-   "cautions": [
-    "いまの価格は90日平均（約4,369円）より14%高めです。平均に戻ると利益が減ります。"
-   ],
-   "metrics": {
-    "price_yen": 5000,
-    "price_is_cart": true,
-    "sales_rank": 2024,
-    "est_monthly_sold": 300,
-    "seller_count_now": 10,
-    "seller_count_90d_ago": 16,
-    "price_vs_avg90_pct": 14.4,
-    "data_updated_at": "2026-12-20T21:30:21.763908+00:00",
-    "data_stale": false
-   },
-   "ceiling": {
-    "ceiling_yen": 2896,
-    "conditional": false,
-    "breakdown": {
-     "sale_price_yen": 5000,
-     "referral_fee_yen": 572,
-     "fba_fee_yen": 532,
-     "misc_cost_yen": 0,
-     "target_profit_yen": 1000,
-     "size_label": "標準"
-    },
-    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
-   },
-   "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0BSN6NQQ7",
-    "keepa_url": "https://keepa.com/#!product/5-B0BSN6NQQ7",
-    "sourcing": [
-     {
-      "label": "価格.com",
-      "url": "https://search.kakaku.com/4971404320741/"
-     },
-     {
-      "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404320741"
-     },
-     {
-      "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404320741"
-     },
-     {
-      "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404320741"
-     },
-     {
-      "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/4971404320741/"
-     },
-     {
-      "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=4971404320741"
-     },
-     {
-      "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=4971404320741"
-     },
-     {
-      "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%28AGATSUMA%29%204971404320741%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
-     }
-    ]
-   },
-   "variations": [],
-   "listing": {
-    "is_new_today": false,
-    "streak_days": 1
-   }
-  },
-  {
-   "rank": 15,
+   "rank": 13,
    "asin": "B0DPZTG9L2",
    "title": "KIOXIA(キオクシア)【日本製】SDカード 128GB EXCERIA PLUS UHS-I U3 V30 Class10 SDXC 最大読出速度100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLNPAE128G",
    "category": "パソコン・周辺機器",
    "image_url": "https://m.media-amazon.com/images/I/51ckOdUh2tL.jpg",
    "grade": "S",
-   "score": 90.1,
-   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み4,177円までなら仕入れてOKです。",
+   "score": 90.6,
+   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み4,260円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ500個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み4,177円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の32人から25人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（6,602円）とほぼ同じです",
-    "この90日で出品者の数が531回動きました（売れて在庫が入れ替わっているサイン）",
+    "送料込み4,260円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の34人から24人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（6,607円）とほぼ同じです",
+    "この90日で出品者の数が532回動きました（売れて在庫が入れ替わっているサイン）",
     "カテゴリーのランキングは31位です"
    ],
    "cautions": [],
    "metrics": {
-    "price_yen": 6580,
+    "price_yen": 6680,
     "price_is_cart": true,
     "sales_rank": 31,
     "est_monthly_sold": 500,
-    "seller_count_now": 25,
-    "seller_count_90d_ago": 32,
-    "price_vs_avg90_pct": -0.3,
-    "data_updated_at": "2026-12-20T21:30:21.726034+00:00",
+    "seller_count_now": 24,
+    "seller_count_90d_ago": 34,
+    "price_vs_avg90_pct": 1.1,
+    "data_updated_at": "2026-12-21T21:30:19.654772+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 4177,
+    "ceiling_yen": 4260,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 6580,
-     "referral_fee_yen": 1115,
+     "sale_price_yen": 6680,
+     "referral_fee_yen": 1132,
      "fba_fee_yen": 288,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -1344,11 +1162,99 @@
    ],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 16,
+   "rank": 14,
+   "asin": "B0BSN6NQQ7",
+   "title": "アガツマ(AGATSUMA)　アンパンマン　どこでもシャワー【2023】",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/41mYMxZatZL.jpg",
+   "grade": "S",
+   "score": 90.2,
+   "headline": "1か月におよそ300個売れているペースです（推定）。送料込み2,896円までなら仕入れてOKです。",
+   "reasons": [
+    "1か月におよそ300個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み2,896円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の18人から7人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（4,371円）より14%高めです",
+    "この90日で出品者の数が565回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは1,891位です"
+   ],
+   "cautions": [
+    "いまの価格は90日平均（約4,371円）より14%高めです。平均に戻ると利益が減ります。"
+   ],
+   "metrics": {
+    "price_yen": 5000,
+    "price_is_cart": true,
+    "sales_rank": 1891,
+    "est_monthly_sold": 300,
+    "seller_count_now": 7,
+    "seller_count_90d_ago": 18,
+    "price_vs_avg90_pct": 14.4,
+    "data_updated_at": "2026-12-21T21:30:19.613586+00:00",
+    "data_stale": false
+   },
+   "ceiling": {
+    "ceiling_yen": 2896,
+    "conditional": false,
+    "breakdown": {
+     "sale_price_yen": 5000,
+     "referral_fee_yen": 572,
+     "fba_fee_yen": 532,
+     "misc_cost_yen": 0,
+     "target_profit_yen": 1000,
+     "size_label": "標準"
+    },
+    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
+   },
+   "links": {
+    "amazon_url": "https://www.amazon.co.jp/dp/B0BSN6NQQ7",
+    "keepa_url": "https://keepa.com/#!product/5-B0BSN6NQQ7",
+    "sourcing": [
+     {
+      "label": "価格.com",
+      "url": "https://search.kakaku.com/4971404320741/"
+     },
+     {
+      "label": "ヨドバシ.com(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404320741"
+     },
+     {
+      "label": "ビックカメラ(型番)",
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404320741"
+     },
+     {
+      "label": "ヤマダウェブコム(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404320741"
+     },
+     {
+      "label": "楽天市場",
+      "url": "https://search.rakuten.co.jp/search/mall/4971404320741/"
+     },
+     {
+      "label": "Yahoo!ショッピング",
+      "url": "https://shopping.yahoo.co.jp/search?p=4971404320741"
+     },
+     {
+      "label": "Google（JANで横断）",
+      "url": "https://www.google.com/search?q=4971404320741"
+     },
+     {
+      "label": "メーカー公式を探す",
+      "url": "https://www.google.com/search?q=%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%28AGATSUMA%29%204971404320741%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+     }
+    ]
+   },
+   "variations": [],
+   "listing": {
+    "is_new_today": false,
+    "streak_days": 2
+   }
+  },
+  {
+   "rank": 15,
    "asin": "B0DTCWLGWX",
    "title": "Aulumu G09 スマホリング Magsafe対応 両面マグネット スタンド、シルバー",
    "category": "家電＆カメラ",
@@ -1362,18 +1268,18 @@
     "出品者は90日前の3人から4人に増えています（ライバルが増えています）",
     "いまの値段は90日の平均（6,711円）とほぼ同じです",
     "この90日で出品者の数が125回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは693位です"
+    "カテゴリーのランキングは727位です"
    ],
    "cautions": [],
    "metrics": {
     "price_yen": 6880,
     "price_is_cart": true,
-    "sales_rank": 693,
+    "sales_rank": 727,
     "est_monthly_sold": 1000,
     "seller_count_now": 4,
     "seller_count_90d_ago": 3,
     "price_vs_avg90_pct": 2.5,
-    "data_updated_at": "2026-12-20T21:30:21.738677+00:00",
+    "data_updated_at": "2026-12-21T21:30:19.670184+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -1430,11 +1336,11 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 17,
+   "rank": 16,
    "asin": "B0CDLM2DH2",
    "title": "Anker Eufy (ユーフィ) Security SmartTrack Link 2個セット 紛失防止タグ",
    "category": "家電＆カメラ",
@@ -1446,20 +1352,20 @@
     "1か月におよそ2,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み2,923円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
     "出品者は90日前の9人から8人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（4,373円）より6%高めです",
+    "いまの値段は90日の平均（4,377円）より6%高めです",
     "この90日で出品者の数が35回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは354位です"
+    "カテゴリーのランキングは403位です"
    ],
    "cautions": [],
    "metrics": {
     "price_yen": 4640,
     "price_is_cart": true,
-    "sales_rank": 354,
+    "sales_rank": 403,
     "est_monthly_sold": 2000,
     "seller_count_now": 8,
     "seller_count_90d_ago": 9,
-    "price_vs_avg90_pct": 6.1,
-    "data_updated_at": "2026-12-20T21:30:21.741704+00:00",
+    "price_vs_avg90_pct": 6.0,
+    "data_updated_at": "2026-12-21T21:30:19.674226+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -1516,11 +1422,11 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 18,
+   "rank": 17,
    "asin": "B0BVNRXFHT",
    "title": "Yubico セキュリティキー C NFC（ブラック）FIDO2/WebAuthn・U2F対応 USB-C/NFC 多要素認証 2要素認証 IP68 防水防塵 耐衝撃",
    "category": "パソコン・周辺機器",
@@ -1531,21 +1437,21 @@
    "reasons": [
     "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み3,613円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の12人から8人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（6,990円）より16%安めです",
+    "出品者は90日前の11人から9人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（7,002円）より16%安めです",
     "この90日で出品者の数が175回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは203位です"
+    "カテゴリーのランキングは237位です"
    ],
    "cautions": [],
    "metrics": {
     "price_yen": 5900,
     "price_is_cart": true,
-    "sales_rank": 203,
+    "sales_rank": 237,
     "est_monthly_sold": 1000,
-    "seller_count_now": 8,
-    "seller_count_90d_ago": 12,
-    "price_vs_avg90_pct": -15.8,
-    "data_updated_at": "2026-12-20T21:30:21.750396+00:00",
+    "seller_count_now": 9,
+    "seller_count_90d_ago": 11,
+    "price_vs_avg90_pct": -15.7,
+    "data_updated_at": "2026-12-21T21:30:19.684020+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -1602,46 +1508,46 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 19,
+   "rank": 18,
    "asin": "B0CJY94BRR",
    "title": "BUFFALO 法人向け 11ax 2x2 デュアルバンド無線LANアクセスポイント WAPM-AX4R",
    "category": "パソコン・周辺機器",
    "image_url": "https://m.media-amazon.com/images/I/31xHpFl6DJL.jpg",
    "grade": "S",
    "score": 87.7,
-   "headline": "1か月におよそ200個売れているペースです（推定）。送料込み52,374円までなら仕入れてOKです。",
+   "headline": "1か月におよそ200個売れているペースです（推定）。送料込み56,444円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ200個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み52,374円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の11人から5人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（54,146円）より20%高めです",
-    "この90日で出品者の数が214回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは4,808位です"
+    "送料込み56,444円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の11人から4人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（54,284円）より29%高めです",
+    "この90日で出品者の数が217回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは7,093位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約54,146円）より20%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約54,284円）より29%高めです。平均に戻ると利益が減ります。"
    ],
    "metrics": {
-    "price_yen": 64900,
+    "price_yen": 69800,
     "price_is_cart": true,
-    "sales_rank": 4808,
+    "sales_rank": 7093,
     "est_monthly_sold": 200,
-    "seller_count_now": 5,
+    "seller_count_now": 4,
     "seller_count_90d_ago": 11,
-    "price_vs_avg90_pct": 19.9,
-    "data_updated_at": "2026-12-20T21:30:21.783266+00:00",
+    "price_vs_avg90_pct": 28.6,
+    "data_updated_at": "2026-12-21T21:30:19.699944+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 52374,
+    "ceiling_yen": 56444,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 64900,
-     "referral_fee_yen": 10994,
+     "sale_price_yen": 69800,
+     "referral_fee_yen": 11824,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -1689,12 +1595,12 @@
    },
    "variations": [],
    "listing": {
-    "is_new_today": true,
-    "streak_days": 1
+    "is_new_today": false,
+    "streak_days": 2
    }
   },
   {
-   "rank": 20,
+   "rank": 19,
    "asin": "B0HK86HS1P",
    "title": "スマートウォッチ【2026 新バージョン】iPhone対応 アンドロイド対応 メンズ レディース Bluetooth通話機能 メッセージ通知 1.83インチ大画面 多種類文字盤 腕時計 多種類運動モード 活動量計 スポーツウォッチ 薄型軽量 天気予報 音楽再生 Smart Watch (L1-20MM-CC1)",
    "category": "家電＆カメラ",
@@ -1705,22 +1611,22 @@
    "reasons": [
     "1か月におよそ200個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
     "送料込み7,326円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "いまの値段は90日の平均（7,072円）より38%高めです",
-    "カテゴリーのランキングは26,411位です"
+    "いまの値段は90日の平均（7,103円）より37%高めです",
+    "カテゴリーのランキングは25,656位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約7,072円）より38%高めです。平均に戻ると利益が減ります。",
+    "いまの価格は90日平均（約7,103円）より37%高めです。平均に戻ると利益が減ります。",
     "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
    ],
    "metrics": {
     "price_yen": 9760,
     "price_is_cart": true,
-    "sales_rank": 26411,
+    "sales_rank": 25656,
     "est_monthly_sold": 200,
     "seller_count_now": 2,
     "seller_count_90d_ago": null,
-    "price_vs_avg90_pct": 38.0,
-    "data_updated_at": "2026-12-20T21:30:21.762627+00:00",
+    "price_vs_avg90_pct": 37.4,
+    "data_updated_at": "2026-12-21T21:30:19.715432+00:00",
     "data_stale": false
    },
    "ceiling": {
@@ -1773,304 +1679,46 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 21,
-   "asin": "B0HGFL7YZ5",
-   "title": "ESR iPhone duo ケース Flexスタンド 4倍米軍MIL規格 Classic Hybrid クリア_ブラック",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/41zIxyqgVKL.jpg",
-   "grade": "S",
-   "score": 86.1,
-   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み4,803円までなら仕入れてOKです。",
-   "reasons": [
-    "1か月におよそ500個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み4,803円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "いまの値段は90日の平均（6,682円）より4%高めです",
-    "カテゴリーのランキングは27位です"
-   ],
-   "cautions": [
-    "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
-   ],
-   "metrics": {
-    "price_yen": 6980,
-    "price_is_cart": true,
-    "sales_rank": 27,
-    "est_monthly_sold": 500,
-    "seller_count_now": 2,
-    "seller_count_90d_ago": null,
-    "price_vs_avg90_pct": 4.5,
-    "data_updated_at": "2026-12-20T21:30:21.799257+00:00",
-    "data_stale": false
-   },
-   "ceiling": {
-    "ceiling_yen": 4803,
-    "conditional": false,
-    "breakdown": {
-     "sale_price_yen": 6980,
-     "referral_fee_yen": 645,
-     "fba_fee_yen": 532,
-     "misc_cost_yen": 0,
-     "target_profit_yen": 1000,
-     "size_label": "標準"
-    },
-    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
-   },
-   "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0HGFL7YZ5",
-    "keepa_url": "https://keepa.com/#!product/5-B0HGFL7YZ5",
-    "sourcing": [
-     {
-      "label": "価格.com",
-      "url": "https://search.kakaku.com/4894240299982/"
-     },
-     {
-      "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20ESR%20ESR"
-     },
-     {
-      "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20ESR%20ESR"
-     },
-     {
-      "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20ESR%20ESR"
-     },
-     {
-      "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/4894240299982/"
-     },
-     {
-      "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=4894240299982"
-     },
-     {
-      "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=4894240299982"
-     },
-     {
-      "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=ESR%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
-     }
-    ]
-   },
-   "variations": [],
-   "listing": {
-    "is_new_today": false,
-    "streak_days": 1
-   }
-  },
-  {
-   "rank": 22,
-   "asin": "B0FVS2ZQGS",
-   "title": "Philoent プロジェクター 家庭用 超小型 【2026最新 Android TV14.0搭載＆388g史上最軽＆HiFi外部スピーカー】",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/41umzJc-PkL.jpg",
-   "grade": "S",
-   "score": 86.0,
-   "headline": "1か月におよそ2,000個売れているペースです（推定）。送料込み5,792円までなら仕入れてOKです。",
-   "reasons": [
-    "1か月におよそ2,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み5,792円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の7人から5人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（8,176円）とほぼ同じです",
-    "この90日で出品者の数が28回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは31位です"
-   ],
-   "cautions": [],
-   "metrics": {
-    "price_yen": 8070,
-    "price_is_cart": true,
-    "sales_rank": 31,
-    "est_monthly_sold": 2000,
-    "seller_count_now": 5,
-    "seller_count_90d_ago": 7,
-    "price_vs_avg90_pct": -1.3,
-    "data_updated_at": "2026-12-20T21:30:21.800349+00:00",
-    "data_stale": false
-   },
-   "ceiling": {
-    "ceiling_yen": 5792,
-    "conditional": false,
-    "breakdown": {
-     "sale_price_yen": 8070,
-     "referral_fee_yen": 746,
-     "fba_fee_yen": 532,
-     "misc_cost_yen": 0,
-     "target_profit_yen": 1000,
-     "size_label": "標準"
-    },
-    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
-   },
-   "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0FVS2ZQGS",
-    "keepa_url": "https://keepa.com/#!product/5-B0FVS2ZQGS",
-    "sourcing": [
-     {
-      "label": "価格.com",
-      "url": "https://search.kakaku.com/0793876981381/"
-     },
-     {
-      "label": "ヨドバシ.com",
-      "url": "https://www.yodobashi.com/?word=Philoent%20%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E5%AE%B6%E5%BA%AD%E7%94%A8%20%E8%B6%85%E5%B0%8F%E5%9E%8B"
-     },
-     {
-      "label": "ビックカメラ",
-      "url": "https://www.biccamera.com/bc/category/?q=Philoent%20%83v%83%8D%83W%83F%83N%83%5E%81%5B%20%89%C6%92%EB%97p%20%92%B4%8F%AC%8C%5E"
-     },
-     {
-      "label": "ヤマダウェブコム",
-      "url": "https://www.yamada-denkiweb.com/search/Philoent%20%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E5%AE%B6%E5%BA%AD%E7%94%A8%20%E8%B6%85%E5%B0%8F%E5%9E%8B/"
-     },
-     {
-      "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/0793876981381/"
-     },
-     {
-      "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=0793876981381"
-     },
-     {
-      "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=0793876981381"
-     },
-     {
-      "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=Philoent%20%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E5%AE%B6%E5%BA%AD%E7%94%A8%20%E8%B6%85%E5%B0%8F%E5%9E%8B%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
-     }
-    ]
-   },
-   "variations": [],
-   "listing": {
-    "is_new_today": false,
-    "streak_days": 1
-   }
-  },
-  {
-   "rank": 23,
-   "asin": "B01NAVANRX",
-   "title": "Anker SoundCore 2 (ブラック) USB Type-C充電【小型Bluetoothスピーカー】",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/31z2D379TJL.jpg",
-   "grade": "S",
-   "score": 85.5,
-   "headline": "1か月におよそ5,000個売れているペースです（推定）。送料込み3,905円までなら仕入れてOKです。",
-   "reasons": [
-    "1か月におよそ5,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み3,905円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前から3人のままで変わっていません",
-    "いまの値段は90日の平均（5,179円）とほぼ同じです",
-    "この90日で出品者の数が66回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは72位です"
-   ],
-   "cautions": [],
-   "metrics": {
-    "price_yen": 5990,
-    "price_is_cart": true,
-    "sales_rank": 72,
-    "est_monthly_sold": 5000,
-    "seller_count_now": 3,
-    "seller_count_90d_ago": 3,
-    "price_vs_avg90_pct": 2.9,
-    "data_updated_at": "2026-12-20T21:30:21.691369+00:00",
-    "data_stale": false
-   },
-   "ceiling": {
-    "ceiling_yen": 3905,
-    "conditional": false,
-    "breakdown": {
-     "sale_price_yen": 5990,
-     "referral_fee_yen": 553,
-     "fba_fee_yen": 532,
-     "misc_cost_yen": 0,
-     "target_profit_yen": 1000,
-     "size_label": "標準"
-    },
-    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
-   },
-   "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B01NAVANRX",
-    "keepa_url": "https://keepa.com/#!product/5-B01NAVANRX",
-    "sourcing": [
-     {
-      "label": "価格.com",
-      "url": "https://search.kakaku.com/0848061034912/"
-     },
-     {
-      "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20Soundcore%20A3105"
-     },
-     {
-      "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20Soundcore%20A3105"
-     },
-     {
-      "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20Soundcore%20A3105"
-     },
-     {
-      "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/0848061034912/"
-     },
-     {
-      "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=0848061034912"
-     },
-     {
-      "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=0848061034912"
-     },
-     {
-      "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=Soundcore%20A3105%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
-     }
-    ]
-   },
-   "variations": [],
-   "listing": {
-    "is_new_today": false,
-    "streak_days": 1
-   }
-  },
-  {
-   "rank": 24,
+   "rank": 20,
    "asin": "B06W55K9N6",
    "title": "ウエスタンデジタル(Western Digital) WD ポータブルHDD 2TB USB3.0 ブラック WD Elements Portable 外付けハードディスク / メーカー2年保証 WDBU6Y0020BBK-WESN 国内正規代理店品",
    "category": "パソコン・周辺機器",
    "image_url": "https://m.media-amazon.com/images/I/31uHEg2X1EL.jpg",
    "grade": "S",
-   "score": 85.4,
-   "headline": "1か月におよそ300個売れているペースです（推定）。送料込み19,757円までなら仕入れてOKです。",
+   "score": 86.6,
+   "headline": "1か月におよそ300個売れているペースです（推定）。送料込み20,499円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ300個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み19,757円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "送料込み20,499円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
     "出品者は90日前の6人から10人に増えています（ライバルが増えています）",
-    "いまの値段は90日の平均（22,924円）より12%高めです",
-    "この90日で出品者の数が164回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは1,173位です"
+    "いまの値段は90日の平均（22,993円）より15%高めです",
+    "この90日で出品者の数が166回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは1,479位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約22,924円）より12%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約22,993円）より15%高めです。平均に戻ると利益が減ります。"
    ],
    "metrics": {
-    "price_yen": 25631,
+    "price_yen": 26524,
     "price_is_cart": true,
-    "sales_rank": 1173,
+    "sales_rank": 1479,
     "est_monthly_sold": 300,
     "seller_count_now": 10,
     "seller_count_90d_ago": 6,
-    "price_vs_avg90_pct": 11.8,
-    "data_updated_at": "2026-12-20T21:30:21.803615+00:00",
+    "price_vs_avg90_pct": 15.4,
+    "data_updated_at": "2026-12-21T21:30:19.761361+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 19757,
+    "ceiling_yen": 20499,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 25631,
-     "referral_fee_yen": 4342,
+     "sale_price_yen": 26524,
+     "referral_fee_yen": 4493,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -2119,46 +1767,44 @@
    "variations": [],
    "listing": {
     "is_new_today": false,
-    "streak_days": 1
+    "streak_days": 2
    }
   },
   {
-   "rank": 25,
-   "asin": "B08LDDWNGD",
-   "title": "エレコム HDD 外付けハードディスク 6TB SeeQVault対応 テレビ録画 かんたん接続ガイド付き 静音ファンレス設計 ブラック ELD-QEN2060UBK",
+   "rank": 21,
+   "asin": "B0HMHQKSZQ",
+   "title": "タブレット Android17 36GB+128GB+1TB拡張 WiFi6モデル 8コアCPU GeminiAI内蔵 1280*800解像度",
    "category": "パソコン・周辺機器",
-   "image_url": "https://m.media-amazon.com/images/I/31Zgaqlc35L.jpg",
+   "image_url": "https://m.media-amazon.com/images/I/51iy1d7wxcL.jpg",
    "grade": "S",
-   "score": 84.1,
-   "headline": "1か月におよそ100個売れているペースです（推定）。送料込み33,021円までなら仕入れてOKです。",
+   "score": 76.5,
+   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み10,095円までなら仕入れてOKです。",
    "reasons": [
-    "1か月におよそ100個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み33,021円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の23人から14人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（32,892円）より21%高めです",
-    "この90日で出品者の数が321回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは3,186位です"
+    "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み10,095円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "いまの値段は90日の平均（20,111円）より30%安めです",
+    "カテゴリーのランキングは177位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約32,892円）より21%高めです。平均に戻ると利益が減ります。"
+    "データが足りない項目があります: 売れている証拠。その分は判定から外して計算しています。"
    ],
    "metrics": {
-    "price_yen": 41600,
+    "price_yen": 13998,
     "price_is_cart": true,
-    "sales_rank": 3186,
-    "est_monthly_sold": 100,
-    "seller_count_now": 14,
-    "seller_count_90d_ago": 23,
-    "price_vs_avg90_pct": 21.0,
-    "data_updated_at": "2026-12-20T21:30:21.886437+00:00",
+    "sales_rank": 177,
+    "est_monthly_sold": 1000,
+    "seller_count_now": 3,
+    "seller_count_90d_ago": null,
+    "price_vs_avg90_pct": -30.4,
+    "data_updated_at": "2026-12-21T21:30:19.948487+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 33021,
+    "ceiling_yen": 10095,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 41600,
-     "referral_fee_yen": 7047,
+     "sale_price_yen": 13998,
+     "referral_fee_yen": 2371,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -2167,40 +1813,40 @@
     "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
    },
    "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B08LDDWNGD",
-    "keepa_url": "https://keepa.com/#!product/5-B08LDDWNGD",
+    "amazon_url": "https://www.amazon.co.jp/dp/B0HMHQKSZQ",
+    "keepa_url": "https://keepa.com/#!product/5-B0HMHQKSZQ",
     "sourcing": [
      {
       "label": "価格.com",
-      "url": "https://search.kakaku.com/4549550192613/"
+      "url": "https://search.kakaku.com/0768979559256/"
      },
      {
-      "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%20ELD-QEN2060UBK"
+      "label": "ヨドバシ.com",
+      "url": "https://www.yodobashi.com/?word=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%20Android17%2036GB%20128GB%201TB%E6%8B%A1%E5%BC%B5%20WiFi6%E3%83%A2%E3%83%87"
      },
      {
-      "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%20ELD-QEN2060UBK"
+      "label": "ビックカメラ",
+      "url": "https://www.biccamera.com/bc/category/?q=%83%5E%83u%83%8C%83b%83g%20Android17%2036GB%20128GB%201TB%8Ag%92%A3%20WiFi6%83%82%83f"
      },
      {
-      "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%20ELD-QEN2060UBK"
+      "label": "ヤマダウェブコム",
+      "url": "https://www.yamada-denkiweb.com/search/%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%20Android17%2036GB%20128GB%201TB%E6%8B%A1%E5%BC%B5%20WiFi6%E3%83%A2%E3%83%87/"
      },
      {
       "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/4549550192613/"
+      "url": "https://search.rakuten.co.jp/search/mall/0768979559256/"
      },
      {
       "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=4549550192613"
+      "url": "https://shopping.yahoo.co.jp/search?p=0768979559256"
      },
      {
       "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=4549550192613"
+      "url": "https://www.google.com/search?q=0768979559256"
      },
      {
       "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%28ELECOM%29%20ELD-QEN2060UBK%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+      "url": "https://www.google.com/search?q=HiGrace%20%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%20Android17%2036GB%20128GB%201TB%E6%8B%A1%E5%BC%B5%20WiFi6%E3%83%A2%E3%83%87%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
      }
     ]
    },
@@ -2211,42 +1857,44 @@
    }
   },
   {
-   "rank": 26,
-   "asin": "B0F4K8FY1R",
-   "title": "バッファロー 外付けHDD Seagate製ドライブ内蔵 HD-SGDA4U3-B [ブラック] [容量:4TB インターフェース:USB3.2 Gen1]",
-   "category": "パソコン・周辺機器",
-   "image_url": "https://m.media-amazon.com/images/I/41JgQItkBCL.jpg",
-   "grade": "S",
-   "score": 83.1,
-   "headline": "1か月におよそ100個売れているペースです（推定）。送料込み27,124円までなら仕入れてOKです。",
+   "rank": 22,
+   "asin": "B0GKZSKGND",
+   "title": "[バンダイ(BANDAI)] ずっと×2なかよしケータイ サンリオキャラクターズ CINNAMOROLL Ver. 対象年齢 6 才以上",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/41NxwZ8kRuL.jpg",
+   "grade": "A",
+   "score": 100.0,
+   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み10,778円までなら仕入れてOKです。",
    "reasons": [
-    "1か月におよそ100個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み27,124円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の34人から16人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（27,113円）より27%高めです",
-    "この90日で出品者の数が226回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは9,024位です"
+    "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み10,778円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の26人から9人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（8,639円）より61%高めです",
+    "この90日で出品者の数が615回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは685位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約27,113円）より27%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約8,639円）より61%高めです。平均に戻ると利益が減ります。",
+    "値段はカート価格ではなく推定です。Amazonで実際の販売価格を確かめてください。",
+    "BANDAIは真贋調査・知的財産の申し立てを受けやすいと言われるブランドです。仕入れる場合は正規店の領収書を保管してください。"
    ],
    "metrics": {
-    "price_yen": 34500,
-    "price_is_cart": true,
-    "sales_rank": 9024,
-    "est_monthly_sold": 100,
-    "seller_count_now": 16,
-    "seller_count_90d_ago": 34,
-    "price_vs_avg90_pct": 27.2,
-    "data_updated_at": "2026-12-20T21:30:22.004820+00:00",
+    "price_yen": 13900,
+    "price_is_cart": false,
+    "sales_rank": 685,
+    "est_monthly_sold": 1000,
+    "seller_count_now": 9,
+    "seller_count_90d_ago": 26,
+    "price_vs_avg90_pct": 60.9,
+    "data_updated_at": "2026-12-21T21:30:19.950107+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 27124,
+    "ceiling_yen": 10778,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 34500,
-     "referral_fee_yen": 5844,
+     "sale_price_yen": 13900,
+     "referral_fee_yen": 1590,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -2255,40 +1903,407 @@
     "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
    },
    "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0F4K8FY1R",
-    "keepa_url": "https://keepa.com/#!product/5-B0F4K8FY1R",
+    "amazon_url": "https://www.amazon.co.jp/dp/B0GKZSKGND",
+    "keepa_url": "https://keepa.com/#!product/5-B0GKZSKGND",
     "sourcing": [
      {
       "label": "価格.com",
-      "url": "https://search.kakaku.com/4981254072493/"
+      "url": "https://search.kakaku.com/4582769904462/"
      },
      {
       "label": "ヨドバシ.com",
-      "url": "https://www.yodobashi.com/?word=%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20%E5%A4%96%E4%BB%98%E3%81%91HDD%20Seagate%E8%A3%BD%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E5%86%85%E8%94%B5%20HD%20SGDA4U3"
+      "url": "https://www.yodobashi.com/?word=%E3%81%9A%E3%81%A3%E3%81%A8%202%E3%81%AA%E3%81%8B%E3%82%88%E3%81%97%E3%82%B1%E3%83%BC%E3%82%BF%E3%82%A4%20%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%BA%20CINNAMOROLL%20Ve"
      },
      {
       "label": "ビックカメラ",
-      "url": "https://www.biccamera.com/bc/category/?q=%83o%83b%83t%83%40%83%8D%81%5B%20%8AO%95t%82%AFHDD%20Seagate%90%BB%83h%83%89%83C%83u%93%E0%91%A0%20HD%20SGDA4U3"
+      "url": "https://www.biccamera.com/bc/category/?q=%82%B8%82%C1%82%C6%202%82%C8%82%A9%82%E6%82%B5%83P%81%5B%83%5E%83C%20%83T%83%93%83%8A%83I%83L%83%83%83%89%83N%83%5E%81%5B%83Y%20CINNAMOROLL%20Ve"
      },
      {
       "label": "ヤマダウェブコム",
-      "url": "https://www.yamada-denkiweb.com/search/%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20%E5%A4%96%E4%BB%98%E3%81%91HDD%20Seagate%E8%A3%BD%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E5%86%85%E8%94%B5%20HD%20SGDA4U3/"
+      "url": "https://www.yamada-denkiweb.com/search/%E3%81%9A%E3%81%A3%E3%81%A8%202%E3%81%AA%E3%81%8B%E3%82%88%E3%81%97%E3%82%B1%E3%83%BC%E3%82%BF%E3%82%A4%20%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%BA%20CINNAMOROLL%20Ve/"
      },
      {
       "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/4981254072493/"
+      "url": "https://search.rakuten.co.jp/search/mall/4582769904462/"
      },
      {
       "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=4981254072493"
+      "url": "https://shopping.yahoo.co.jp/search?p=4582769904462"
      },
      {
       "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=4981254072493"
+      "url": "https://www.google.com/search?q=4582769904462"
      },
      {
       "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC%20%E5%A4%96%E4%BB%98%E3%81%91HDD%20Seagate%E8%A3%BD%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E5%86%85%E8%94%B5%20HD%20SGDA4U3%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+      "url": "https://www.google.com/search?q=BANDAI%20%E3%81%9A%E3%81%A3%E3%81%A8%202%E3%81%AA%E3%81%8B%E3%82%88%E3%81%97%E3%82%B1%E3%83%BC%E3%82%BF%E3%82%A4%20%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%BA%20CINNAMOROLL%20Ve%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+     }
+    ]
+   },
+   "variations": [
+    {
+     "asin": "B0GL11M18N",
+     "title": "[バンダイ(BANDAI)] ずっと×2なかよしケータイ サンリオキャラクターズ KUROMI Ver. 対象年齢 6 才以上"
+    }
+   ],
+   "listing": {
+    "is_new_today": false,
+    "streak_days": 1
+   }
+  },
+  {
+   "rank": 23,
+   "asin": "B0GS4F6977",
+   "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX UX-19 スターター バレットグリフォンH",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/51l6Lty6l1L.jpg",
+   "grade": "A",
+   "score": 100.0,
+   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み7,577円までなら仕入れてOKです。",
+   "reasons": [
+    "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み7,577円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の108人から18人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（4,830円）より111%高めです",
+    "この90日で出品者の数が2009回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは1,750位です"
+   ],
+   "cautions": [
+    "いまの価格は90日平均（約4,830円）より111%高めです。平均に戻ると利益が減ります。",
+    "TAKARA TOMYは真贋調査・知的財産の申し立てを受けやすいと言われるブランドです。仕入れる場合は正規店の領収書を保管してください。"
+   ],
+   "metrics": {
+    "price_yen": 10286,
+    "price_is_cart": true,
+    "sales_rank": 1750,
+    "est_monthly_sold": 1000,
+    "seller_count_now": 18,
+    "seller_count_90d_ago": 108,
+    "price_vs_avg90_pct": 110.8,
+    "data_updated_at": "2026-12-21T21:30:19.962889+00:00",
+    "data_stale": false
+   },
+   "ceiling": {
+    "ceiling_yen": 7577,
+    "conditional": false,
+    "breakdown": {
+     "sale_price_yen": 10286,
+     "referral_fee_yen": 1177,
+     "fba_fee_yen": 532,
+     "misc_cost_yen": 0,
+     "target_profit_yen": 1000,
+     "size_label": "標準"
+    },
+    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
+   },
+   "links": {
+    "amazon_url": "https://www.amazon.co.jp/dp/B0GS4F6977",
+    "keepa_url": "https://keepa.com/#!product/5-B0GS4F6977",
+    "sourcing": [
+     {
+      "label": "価格.com",
+      "url": "https://search.kakaku.com/4904810096160/"
+     },
+     {
+      "label": "ヨドバシ.com",
+      "url": "https://www.yodobashi.com/?word=%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%20BEYBLADE%20X%20%E3%83%99%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89X%20UX%2019"
+     },
+     {
+      "label": "ビックカメラ",
+      "url": "https://www.biccamera.com/bc/category/?q=%83%5E%83J%83%89%83g%83~%81%5B%20BEYBLADE%20X%20%83x%83C%83u%83%8C%81%5B%83hX%20UX%2019"
+     },
+     {
+      "label": "ヤマダウェブコム",
+      "url": "https://www.yamada-denkiweb.com/search/%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%20BEYBLADE%20X%20%E3%83%99%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89X%20UX%2019/"
+     },
+     {
+      "label": "楽天市場",
+      "url": "https://search.rakuten.co.jp/search/mall/4904810096160/"
+     },
+     {
+      "label": "Yahoo!ショッピング",
+      "url": "https://shopping.yahoo.co.jp/search?p=4904810096160"
+     },
+     {
+      "label": "Google（JANで横断）",
+      "url": "https://www.google.com/search?q=4904810096160"
+     },
+     {
+      "label": "メーカー公式を探す",
+      "url": "https://www.google.com/search?q=%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%28TAKARA%20TOMY%29%20%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%20BEYBLADE%20X%20%E3%83%99%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89X%20UX%2019%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+     }
+    ]
+   },
+   "variations": [],
+   "listing": {
+    "is_new_today": false,
+    "streak_days": 1
+   }
+  },
+  {
+   "rank": 24,
+   "asin": "B0GT8FR4W6",
+   "title": "[バンダイ(BANDAI)] 名探偵プリキュア！ まわして変身！ ティアアルカナロッド 対象年齢 3 才以上",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/31RbtAGDKOL.jpg",
+   "grade": "A",
+   "score": 100.0,
+   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み6,438円までなら仕入れてOKです。",
+   "reasons": [
+    "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み6,438円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の157人から51人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（6,840円）より31%高めです",
+    "この90日で出品者の数が720回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは658位です"
+   ],
+   "cautions": [
+    "いまの価格は90日平均（約6,840円）より31%高めです。平均に戻ると利益が減ります。",
+    "BANDAIは真贋調査・知的財産の申し立てを受けやすいと言われるブランドです。仕入れる場合は正規店の領収書を保管してください。"
+   ],
+   "metrics": {
+    "price_yen": 9000,
+    "price_is_cart": true,
+    "sales_rank": 658,
+    "est_monthly_sold": 1000,
+    "seller_count_now": 51,
+    "seller_count_90d_ago": 157,
+    "price_vs_avg90_pct": 31.4,
+    "data_updated_at": "2026-12-21T21:30:19.989941+00:00",
+    "data_stale": false
+   },
+   "ceiling": {
+    "ceiling_yen": 6438,
+    "conditional": false,
+    "breakdown": {
+     "sale_price_yen": 9000,
+     "referral_fee_yen": 1030,
+     "fba_fee_yen": 532,
+     "misc_cost_yen": 0,
+     "target_profit_yen": 1000,
+     "size_label": "標準"
+    },
+    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
+   },
+   "links": {
+    "amazon_url": "https://www.amazon.co.jp/dp/B0GT8FR4W6",
+    "keepa_url": "https://keepa.com/#!product/5-B0GT8FR4W6",
+    "sourcing": [
+     {
+      "label": "価格.com",
+      "url": "https://search.kakaku.com/4582769901560/"
+     },
+     {
+      "label": "ヨドバシ.com(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20BANDAI%204582769901560"
+     },
+     {
+      "label": "ビックカメラ(型番)",
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20BANDAI%204582769901560"
+     },
+     {
+      "label": "ヤマダウェブコム(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20BANDAI%204582769901560"
+     },
+     {
+      "label": "楽天市場",
+      "url": "https://search.rakuten.co.jp/search/mall/4582769901560/"
+     },
+     {
+      "label": "Yahoo!ショッピング",
+      "url": "https://shopping.yahoo.co.jp/search?p=4582769901560"
+     },
+     {
+      "label": "Google（JANで横断）",
+      "url": "https://www.google.com/search?q=4582769901560"
+     },
+     {
+      "label": "メーカー公式を探す",
+      "url": "https://www.google.com/search?q=BANDAI%204582769901560%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+     }
+    ]
+   },
+   "variations": [],
+   "listing": {
+    "is_new_today": false,
+    "streak_days": 1
+   }
+  },
+  {
+   "rank": 25,
+   "asin": "B0GF617WTJ",
+   "title": "[バンダイ(BANDAI)] 名探偵プリキュア！ くるっと変身！ジュエルキュアウォッチ スペシャルセット 対象年齢 3 才以上",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/51n-j7J6HmL.jpg",
+   "grade": "A",
+   "score": 98.6,
+   "headline": "1か月におよそ3,000個売れているペースです（推定）。送料込み5,367円までなら仕入れてOKです。",
+   "reasons": [
+    "1か月におよそ3,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み5,367円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の15人から9人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（6,094円）より28%高めです",
+    "この90日で出品者の数が206回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは143位です"
+   ],
+   "cautions": [
+    "いまの価格は90日平均（約6,094円）より28%高めです。平均に戻ると利益が減ります。",
+    "値段はカート価格ではなく推定です。Amazonで実際の販売価格を確かめてください。",
+    "BANDAIは真贋調査・知的財産の申し立てを受けやすいと言われるブランドです。仕入れる場合は正規店の領収書を保管してください。"
+   ],
+   "metrics": {
+    "price_yen": 7790,
+    "price_is_cart": false,
+    "sales_rank": 143,
+    "est_monthly_sold": 3000,
+    "seller_count_now": 9,
+    "seller_count_90d_ago": 15,
+    "price_vs_avg90_pct": 27.8,
+    "data_updated_at": "2026-12-21T21:30:20.046177+00:00",
+    "data_stale": false
+   },
+   "ceiling": {
+    "ceiling_yen": 5367,
+    "conditional": false,
+    "breakdown": {
+     "sale_price_yen": 7790,
+     "referral_fee_yen": 891,
+     "fba_fee_yen": 532,
+     "misc_cost_yen": 0,
+     "target_profit_yen": 1000,
+     "size_label": "標準"
+    },
+    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
+   },
+   "links": {
+    "amazon_url": "https://www.amazon.co.jp/dp/B0GF617WTJ",
+    "keepa_url": "https://keepa.com/#!product/5-B0GF617WTJ",
+    "sourcing": [
+     {
+      "label": "価格.com",
+      "url": "https://search.kakaku.com/4582769904011/"
+     },
+     {
+      "label": "ヨドバシ.com(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20BANDAI%20904011"
+     },
+     {
+      "label": "ビックカメラ(型番)",
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20BANDAI%20904011"
+     },
+     {
+      "label": "ヤマダウェブコム(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20BANDAI%20904011"
+     },
+     {
+      "label": "楽天市場",
+      "url": "https://search.rakuten.co.jp/search/mall/4582769904011/"
+     },
+     {
+      "label": "Yahoo!ショッピング",
+      "url": "https://shopping.yahoo.co.jp/search?p=4582769904011"
+     },
+     {
+      "label": "Google（JANで横断）",
+      "url": "https://www.google.com/search?q=4582769904011"
+     },
+     {
+      "label": "メーカー公式を探す",
+      "url": "https://www.google.com/search?q=BANDAI%20904011%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+     }
+    ]
+   },
+   "variations": [
+    {
+     "asin": "B0GF5ZL89H",
+     "title": "[バンダイ(BANDAI)] 名探偵プリキュア！ くるっと変身！ ジュエルキュアウォッチ（特典：「プリキュアマコトジュエル（キミとアイドルプリキュア♪ver.)」付き） 対象年齢 3 才以上"
+    }
+   ],
+   "listing": {
+    "is_new_today": true,
+    "streak_days": 1
+   }
+  },
+  {
+   "rank": 26,
+   "asin": "B0FH4FD9NB",
+   "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX UX-15 シャークスケイルデッキセット",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/51dYrhLWd2L.jpg",
+   "grade": "A",
+   "score": 98.5,
+   "headline": "1か月におよそ800個売れているペースです（推定）。送料込み12,460円までなら仕入れてOKです。",
+   "reasons": [
+    "1か月におよそ800個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み12,460円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の57人から13人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（11,082円）より34%高めです",
+    "この90日で出品者の数が850回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは4,884位です"
+   ],
+   "cautions": [
+    "いまの価格は90日平均（約11,082円）より34%高めです。平均に戻ると利益が減ります。",
+    "TAKARA TOMYは真贋調査・知的財産の申し立てを受けやすいと言われるブランドです。仕入れる場合は正規店の領収書を保管してください。"
+   ],
+   "metrics": {
+    "price_yen": 15800,
+    "price_is_cart": true,
+    "sales_rank": 4884,
+    "est_monthly_sold": 800,
+    "seller_count_now": 13,
+    "seller_count_90d_ago": 57,
+    "price_vs_avg90_pct": 34.5,
+    "data_updated_at": "2026-12-21T21:30:20.007682+00:00",
+    "data_stale": false
+   },
+   "ceiling": {
+    "ceiling_yen": 12460,
+    "conditional": false,
+    "breakdown": {
+     "sale_price_yen": 15800,
+     "referral_fee_yen": 1808,
+     "fba_fee_yen": 532,
+     "misc_cost_yen": 0,
+     "target_profit_yen": 1000,
+     "size_label": "標準"
+    },
+    "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
+   },
+   "links": {
+    "amazon_url": "https://www.amazon.co.jp/dp/B0FH4FD9NB",
+    "keepa_url": "https://keepa.com/#!product/5-B0FH4FD9NB",
+    "sourcing": [
+     {
+      "label": "価格.com",
+      "url": "https://search.kakaku.com/4904810982432/"
+     },
+     {
+      "label": "ヨドバシ.com",
+      "url": "https://www.yodobashi.com/?word=%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%20BEYBLADE%20X%20%E3%83%99%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89X%20UX%2015"
+     },
+     {
+      "label": "ビックカメラ",
+      "url": "https://www.biccamera.com/bc/category/?q=%83%5E%83J%83%89%83g%83~%81%5B%20BEYBLADE%20X%20%83x%83C%83u%83%8C%81%5B%83hX%20UX%2015"
+     },
+     {
+      "label": "ヤマダウェブコム",
+      "url": "https://www.yamada-denkiweb.com/search/%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%20BEYBLADE%20X%20%E3%83%99%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89X%20UX%2015/"
+     },
+     {
+      "label": "楽天市場",
+      "url": "https://search.rakuten.co.jp/search/mall/4904810982432/"
+     },
+     {
+      "label": "Yahoo!ショッピング",
+      "url": "https://shopping.yahoo.co.jp/search?p=4904810982432"
+     },
+     {
+      "label": "Google（JANで横断）",
+      "url": "https://www.google.com/search?q=4904810982432"
+     },
+     {
+      "label": "メーカー公式を探す",
+      "url": "https://www.google.com/search?q=%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%28TAKARA%20TOMY%29%20%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC%20BEYBLADE%20X%20%E3%83%99%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89X%20UX%2015%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
      }
     ]
    },
@@ -2300,169 +2315,173 @@
   },
   {
    "rank": 27,
-   "asin": "B0H4ZFB4K8",
-   "title": "スマートウォッチ 2026年新モデル【1000mAh電池 保護フィルム付属】iPhone対応 アンドロイド対応 長持ちバッテリー Smart Watch IP68生活防水 Bluetooth6.0 活動量計 薄型 軽量 腕時計 通話機能付き メッセージ通知 スポーツウォッチ 音楽再生 多機能スマートウォッチ 多種類運動モード 多種類文字盤 (ローズゴールド)",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/41-z1IVwaBL.jpg",
-   "grade": "S",
-   "score": 82.0,
-   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み12,235円までなら仕入れてOKです。",
+   "asin": "B0FXM9RYV2",
+   "title": "サンリオ(SANRIO) なかよくおしゃべりぬいぐるみ シナモロール 対象年齢3才以上 219304",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/41S-63TAJUL.jpg",
+   "grade": "A",
+   "score": 97.2,
+   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み7,290円までなら仕入れてOKです。",
    "reasons": [
     "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み12,235円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の1人から4人に増えています（ライバルが増えています）",
-    "いまの値段は90日の平均（11,207円）より33%高めです",
-    "この90日で出品者の数が3回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは2,034位です"
+    "送料込み7,290円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の8人から4人に減っています（ライバルが減っています）",
+    "いまの値段は90日の平均（6,731円）より48%高めです",
+    "この90日で出品者の数が140回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは440位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約11,207円）より33%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約6,731円）より48%高めです。平均に戻ると利益が減ります。",
+    "値段はカート価格ではなく推定です。Amazonで実際の販売価格を確かめてください。"
    ],
    "metrics": {
-    "price_yen": 14900,
-    "price_is_cart": true,
-    "sales_rank": 2034,
+    "price_yen": 9962,
+    "price_is_cart": false,
+    "sales_rank": 440,
     "est_monthly_sold": 1000,
     "seller_count_now": 4,
-    "seller_count_90d_ago": 1,
-    "price_vs_avg90_pct": 33.0,
-    "data_updated_at": "2026-12-20T21:30:22.048026+00:00",
+    "seller_count_90d_ago": 8,
+    "price_vs_avg90_pct": 48.0,
+    "data_updated_at": "2026-12-21T21:30:20.055482+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 12235,
+    "ceiling_yen": 7290,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 14900,
-     "referral_fee_yen": 1377,
-     "fba_fee_yen": 288,
+     "sale_price_yen": 9962,
+     "referral_fee_yen": 1140,
+     "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
-     "size_label": "小型"
+     "size_label": "標準"
     },
     "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
    },
    "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0H4ZFB4K8",
-    "keepa_url": "https://keepa.com/#!product/5-B0H4ZFB4K8",
+    "amazon_url": "https://www.amazon.co.jp/dp/B0FXM9RYV2",
+    "keepa_url": "https://keepa.com/#!product/5-B0FXM9RYV2",
     "sourcing": [
      {
       "label": "価格.com",
-      "url": "https://search.kakaku.com/0729634973312/"
+      "url": "https://search.kakaku.com/4550624219303/"
      },
      {
-      "label": "ヨドバシ.com",
-      "url": "https://www.yodobashi.com/?word=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%202026%E5%B9%B4%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB%20iPhone%E5%AF%BE%E5%BF%9C%20%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E5%AF%BE%E5%BF%9C%20%E9%95%B7%E6%8C%81%E3%81%A1"
+      "label": "ヨドバシ.com(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20219304"
      },
      {
-      "label": "ビックカメラ",
-      "url": "https://www.biccamera.com/bc/category/?q=%83X%83%7D%81%5B%83g%83E%83H%83b%83%60%202026%94N%90V%83%82%83f%83%8B%20iPhone%91%CE%89%9E%20%83A%83%93%83h%83%8D%83C%83h%91%CE%89%9E%20%92%B7%8E%9D%82%BF"
+      "label": "ビックカメラ(型番)",
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20219304"
      },
      {
-      "label": "ヤマダウェブコム",
-      "url": "https://www.yamada-denkiweb.com/search/%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%202026%E5%B9%B4%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB%20iPhone%E5%AF%BE%E5%BF%9C%20%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E5%AF%BE%E5%BF%9C%20%E9%95%B7%E6%8C%81%E3%81%A1/"
+      "label": "ヤマダウェブコム(型番)",
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%20219304"
      },
      {
       "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/0729634973312/"
+      "url": "https://search.rakuten.co.jp/search/mall/4550624219303/"
      },
      {
       "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=0729634973312"
+      "url": "https://shopping.yahoo.co.jp/search?p=4550624219303"
      },
      {
       "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=0729634973312"
+      "url": "https://www.google.com/search?q=4550624219303"
      },
      {
       "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=VANBOKEE%20%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%202026%E5%B9%B4%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB%20iPhone%E5%AF%BE%E5%BF%9C%20%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E5%AF%BE%E5%BF%9C%20%E9%95%B7%E6%8C%81%E3%81%A1%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+      "url": "https://www.google.com/search?q=%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA%28SANRIO%29%20219304%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
      }
     ]
    },
    "variations": [],
    "listing": {
-    "is_new_today": false,
+    "is_new_today": true,
     "streak_days": 1
    }
   },
   {
    "rank": 28,
-   "asin": "B09MMYXS9D",
-   "title": "Lexar SDカード Professional 1800x SDXCカード 最大読込280MB/秒 書込210MB/秒 UHS-II Class 10 U3 V60 4K Ultra HD 動画撮影 国内正規品 (128GB) LSD1800128G-BNNNG",
-   "category": "パソコン・周辺機器",
-   "image_url": "https://m.media-amazon.com/images/I/41CmhdRWpeL.jpg",
-   "grade": "S",
-   "score": 81.7,
-   "headline": "1か月におよそ500個売れているペースです（推定）。送料込み8,513円までなら仕入れてOKです。",
+   "asin": "B0C588TMJN",
+   "title": "セガフェイブ(SEGA FAVE) ヘッドセットではいしん カメラもIN マウスできせかえ すみっコぐらしパソコン MY LIVE",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/41MzhOHKLHL.jpg",
+   "grade": "A",
+   "score": 97.0,
+   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み19,970円までなら仕入れてOKです。",
    "reasons": [
-    "1か月におよそ500個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み8,513円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の15人から12人に減っています（ライバルが減っています）",
-    "いまの値段は90日の平均（14,270円）より17%安めです",
-    "この90日で出品者の数が113回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは935位です"
+    "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み19,970円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の16人から21人に増えています（ライバルが増えています）",
+    "いまの値段は90日の平均（18,751円）より29%高めです",
+    "この90日で出品者の数が581回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは1,077位です"
    ],
-   "cautions": [],
+   "cautions": [
+    "いまの価格は90日平均（約18,751円）より29%高めです。平均に戻ると利益が減ります。",
+    "値段はカート価格ではなく推定です。Amazonで実際の販売価格を確かめてください。"
+   ],
    "metrics": {
-    "price_yen": 11800,
-    "price_is_cart": true,
-    "sales_rank": 935,
-    "est_monthly_sold": 500,
-    "seller_count_now": 12,
-    "seller_count_90d_ago": 15,
-    "price_vs_avg90_pct": -17.3,
-    "data_updated_at": "2026-12-20T21:30:22.049924+00:00",
+    "price_yen": 24280,
+    "price_is_cart": false,
+    "sales_rank": 1077,
+    "est_monthly_sold": 1000,
+    "seller_count_now": 21,
+    "seller_count_90d_ago": 16,
+    "price_vs_avg90_pct": 29.5,
+    "data_updated_at": "2026-12-21T21:30:20.061521+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 8513,
+    "ceiling_yen": 19970,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 11800,
-     "referral_fee_yen": 1999,
-     "fba_fee_yen": 288,
+     "sale_price_yen": 24280,
+     "referral_fee_yen": 2778,
+     "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
-     "size_label": "小型"
+     "size_label": "標準"
     },
     "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
    },
    "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B09MMYXS9D",
-    "keepa_url": "https://keepa.com/#!product/5-B09MMYXS9D",
+    "amazon_url": "https://www.amazon.co.jp/dp/B0C588TMJN",
+    "keepa_url": "https://keepa.com/#!product/5-B0C588TMJN",
     "sourcing": [
      {
       "label": "価格.com",
-      "url": "https://search.kakaku.com/0843367124503/"
+      "url": "https://search.kakaku.com/4979750813696/"
      },
      {
       "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20Lexar%20LSD1800128G-BNNNG"
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%82%BB%E3%82%AC%E3%83%95%E3%82%A7%E3%82%A4%E3%83%96%204979750813696"
      },
      {
       "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20Lexar%20LSD1800128G-BNNNG"
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%82%BB%E3%82%AC%E3%83%95%E3%82%A7%E3%82%A4%E3%83%96%204979750813696"
      },
      {
       "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20Lexar%20LSD1800128G-BNNNG"
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%82%BB%E3%82%AC%E3%83%95%E3%82%A7%E3%82%A4%E3%83%96%204979750813696"
      },
      {
       "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/0843367124503/"
+      "url": "https://search.rakuten.co.jp/search/mall/4979750813696/"
      },
      {
       "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=0843367124503"
+      "url": "https://shopping.yahoo.co.jp/search?p=4979750813696"
      },
      {
       "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=0843367124503"
+      "url": "https://www.google.com/search?q=4979750813696"
      },
      {
       "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=Lexar%20LSD1800128G-BNNNG%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+      "url": "https://www.google.com/search?q=%E3%82%BB%E3%82%AC%E3%83%95%E3%82%A7%E3%82%A4%E3%83%96%28SEGA%20FAVE%29%204979750813696%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
      }
     ]
    },
@@ -2474,39 +2493,42 @@
   },
   {
    "rank": 29,
-   "asin": "B0C5DB4CR7",
-   "title": "オーム電機AudioComm CDラジオ CDプレーヤー ポータブル コンパクト ステレオ コンセント 電池式 ホワイト 英会話 語学学習 英検対策 リスニング ヒアリング対策 TOEIC対策 幼児教育 ダンス ラジオ体操 RCR-875Z 03-5036 OHM",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/51PxQW8rnfL.jpg",
-   "grade": "S",
-   "score": 76.7,
-   "headline": "1か月におよそ300個売れているペースです（推定）。送料込み2,933円までなら仕入れてOKです。",
+   "asin": "B0D95DBWG7",
+   "title": "アガツマ(AGATSUMA) ラブあみ サンリオ Sanrio characters #推しキャラDIY マスコットメーカー （対象年齢6歳以上）",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/51CmK5SYJtL.jpg",
+   "grade": "A",
+   "score": 96.1,
+   "headline": "1か月におよそ3,000個売れているペースです（推定）。送料込み4,827円までなら仕入れてOKです。",
    "reasons": [
-    "1か月におよそ300個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み2,933円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の29人から41人に増えています（ライバルが増えています）",
-    "いまの値段は90日の平均（5,049円）とほぼ同じです",
-    "この90日で出品者の数が274回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは2,660位です"
+    "1か月におよそ3,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み4,827円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の9人から18人に増えています（ライバルが増えています）",
+    "いまの値段は90日の平均（4,913円）より46%高めです",
+    "この90日で出品者の数が234回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは334位です"
    ],
-   "cautions": [],
+   "cautions": [
+    "いまの価格は90日平均（約4,913円）より46%高めです。平均に戻ると利益が減ります。",
+    "値段はカート価格ではなく推定です。Amazonで実際の販売価格を確かめてください。"
+   ],
    "metrics": {
-    "price_yen": 4920,
-    "price_is_cart": true,
-    "sales_rank": 2660,
-    "est_monthly_sold": 300,
-    "seller_count_now": 41,
-    "seller_count_90d_ago": 29,
-    "price_vs_avg90_pct": -2.6,
-    "data_updated_at": "2026-12-20T21:30:22.076081+00:00",
+    "price_yen": 7180,
+    "price_is_cart": false,
+    "sales_rank": 334,
+    "est_monthly_sold": 3000,
+    "seller_count_now": 18,
+    "seller_count_90d_ago": 9,
+    "price_vs_avg90_pct": 46.1,
+    "data_updated_at": "2026-12-21T21:30:20.122830+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 2933,
+    "ceiling_yen": 4827,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 4920,
-     "referral_fee_yen": 455,
+     "sale_price_yen": 7180,
+     "referral_fee_yen": 821,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -2515,44 +2537,49 @@
     "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
    },
    "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0C5DB4CR7",
-    "keepa_url": "https://keepa.com/#!product/5-B0C5DB4CR7",
+    "amazon_url": "https://www.amazon.co.jp/dp/B0D95DBWG7",
+    "keepa_url": "https://keepa.com/#!product/5-B0D95DBWG7",
     "sourcing": [
      {
       "label": "価格.com",
-      "url": "https://search.kakaku.com/4971275350366/"
+      "url": "https://search.kakaku.com/4971404323117/"
      },
      {
       "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%82%AA%E3%83%BC%E3%83%A0%20RCR-875Z"
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404323117"
      },
      {
       "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%82%AA%E3%83%BC%E3%83%A0%20RCR-875Z"
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404323117"
      },
      {
       "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%82%AA%E3%83%BC%E3%83%A0%20RCR-875Z"
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%204971404323117"
      },
      {
       "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/4971275350366/"
+      "url": "https://search.rakuten.co.jp/search/mall/4971404323117/"
      },
      {
       "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=4971275350366"
+      "url": "https://shopping.yahoo.co.jp/search?p=4971404323117"
      },
      {
       "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=4971275350366"
+      "url": "https://www.google.com/search?q=4971404323117"
      },
      {
       "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=%E3%82%AA%E3%83%BC%E3%83%A0%EF%BC%88OHM%EF%BC%89%20RCR-875Z%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+      "url": "https://www.google.com/search?q=%E3%82%A2%E3%82%AC%E3%83%84%E3%83%9E%28AGATSUMA%29%204971404323117%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
      }
     ]
    },
-   "variations": [],
+   "variations": [
+    {
+     "asin": "B0H5JSKHNK",
+     "title": "アガツマ(AGATSUMA)ラブあみ シナモロール＃推しキャラDIY マスコットメーカー(対象年齢：6歳以上)"
+    }
+   ],
    "listing": {
     "is_new_today": false,
     "streak_days": 1
@@ -2560,41 +2587,42 @@
   },
   {
    "rank": 30,
-   "asin": "B0HGQWK6YN",
-   "title": "【VANBOKEE】 H27 イヤーカフ型 イヤホン bluetooth ワイヤレスイヤホン オープンイヤー 耳挟み式 開放型 最大40時間連続再生 自動ペアリング Type-C充電 瞬時接続 マイク付き iPhone/Android対応 軽量 人間工学設計 オフィス/通勤/スポーツ/プレゼント (Pink)",
-   "category": "家電＆カメラ",
-   "image_url": "https://m.media-amazon.com/images/I/31G2BDyODYL.jpg",
-   "grade": "S",
-   "score": 75.7,
-   "headline": "1か月におよそ400個売れているペースです（推定）。送料込み11,991円までなら仕入れてOKです。",
+   "asin": "B0HGRGW5BC",
+   "title": "りぶはあと マスコット はむにぎり こむぎ (全長約10cm) ハムスター ぬいどり ふわふわ もちもち 47904-30",
+   "category": "おもちゃ",
+   "image_url": "https://m.media-amazon.com/images/I/31+9YtuLFjL.jpg",
+   "grade": "A",
+   "score": 95.5,
+   "headline": "1か月におよそ1,000個売れているペースです（推定）。送料込み2,878円までなら仕入れてOKです。",
    "reasons": [
-    "1か月におよそ400個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
-    "送料込み11,991円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
-    "出品者は90日前の0人から4人に増えています（ライバルが増えています）",
-    "いまの値段は90日の平均（10,497円）より42%高めです",
-    "この90日で出品者の数が4回動きました（売れて在庫が入れ替わっているサイン）",
-    "カテゴリーのランキングは236位です"
+    "1か月におよそ1,000個売れているペースです（Keepaのデータからの推定で、実売数ではありません）",
+    "送料込み2,878円までなら、手数料を引いても利益が残る計算です（手数料を引いて1,000円が残る計算）",
+    "出品者は90日前の0人から8人に増えています（ライバルが増えています）",
+    "いまの値段は90日の平均（3,493円）より43%高めです",
+    "この90日で出品者の数が398回動きました（売れて在庫が入れ替わっているサイン）",
+    "カテゴリーのランキングは123位です"
    ],
    "cautions": [
-    "いまの価格は90日平均（約10,497円）より42%高めです。平均に戻ると利益が減ります。"
+    "いまの価格は90日平均（約3,493円）より43%高めです。平均に戻ると利益が減ります。",
+    "値段はカート価格ではなく推定です。Amazonで実際の販売価格を確かめてください。"
    ],
    "metrics": {
-    "price_yen": 14900,
-    "price_is_cart": true,
-    "sales_rank": 236,
-    "est_monthly_sold": 400,
-    "seller_count_now": 4,
+    "price_yen": 4980,
+    "price_is_cart": false,
+    "sales_rank": 123,
+    "est_monthly_sold": 1000,
+    "seller_count_now": 8,
     "seller_count_90d_ago": 0,
-    "price_vs_avg90_pct": 41.9,
-    "data_updated_at": "2026-12-20T21:30:22.143249+00:00",
+    "price_vs_avg90_pct": 42.6,
+    "data_updated_at": "2026-12-21T21:30:20.100795+00:00",
     "data_stale": false
    },
    "ceiling": {
-    "ceiling_yen": 11991,
+    "ceiling_yen": 2878,
     "conditional": false,
     "breakdown": {
-     "sale_price_yen": 14900,
-     "referral_fee_yen": 1377,
+     "sale_price_yen": 4980,
+     "referral_fee_yen": 570,
      "fba_fee_yen": 532,
      "misc_cost_yen": 0,
      "target_profit_yen": 1000,
@@ -2603,40 +2631,40 @@
     "note": "概算です。確定額はセラーセントラルの手数料シミュレーターで確認してください。"
    },
    "links": {
-    "amazon_url": "https://www.amazon.co.jp/dp/B0HGQWK6YN",
-    "keepa_url": "https://keepa.com/#!product/5-B0HGQWK6YN",
+    "amazon_url": "https://www.amazon.co.jp/dp/B0HGRGW5BC",
+    "keepa_url": "https://keepa.com/#!product/5-B0HGRGW5BC",
     "sourcing": [
      {
       "label": "価格.com",
-      "url": "https://search.kakaku.com/0729634973411/"
+      "url": "https://search.kakaku.com/4523251108937/"
      },
      {
       "label": "ヨドバシ.com(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20VANBOKEE%20H27"
+      "url": "https://www.google.com/search?q=site%3Ayodobashi.com%20LIV%20HEART%2047904-30"
      },
      {
       "label": "ビックカメラ(型番)",
-      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20VANBOKEE%20H27"
+      "url": "https://www.google.com/search?q=site%3Abiccamera.com%20LIV%20HEART%2047904-30"
      },
      {
       "label": "ヤマダウェブコム(型番)",
-      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20VANBOKEE%20H27"
+      "url": "https://www.google.com/search?q=site%3Ayamada-denkiweb.com%20LIV%20HEART%2047904-30"
      },
      {
       "label": "楽天市場",
-      "url": "https://search.rakuten.co.jp/search/mall/0729634973411/"
+      "url": "https://search.rakuten.co.jp/search/mall/4523251108937/"
      },
      {
       "label": "Yahoo!ショッピング",
-      "url": "https://shopping.yahoo.co.jp/search?p=0729634973411"
+      "url": "https://shopping.yahoo.co.jp/search?p=4523251108937"
      },
      {
       "label": "Google（JANで横断）",
-      "url": "https://www.google.com/search?q=0729634973411"
+      "url": "https://www.google.com/search?q=4523251108937"
      },
      {
       "label": "メーカー公式を探す",
-      "url": "https://www.google.com/search?q=VANBOKEE%20H27%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
+      "url": "https://www.google.com/search?q=LIV%20HEART%2047904-30%20%E5%85%AC%E5%BC%8F%20%E9%80%9A%E8%B2%A9"
      }
     ]
    },
